@@ -413,7 +413,7 @@ export function Sidebar({ isOpen, onClose }: SidebarProps) {
             <DropdownMenuContent align="start" side="top" sideOffset={8} className="w-48">
               <DropdownMenuItem asChild>
                 <a
-                  href="https://your-website.com/ragent"
+                  href="https://github.com/sheng198298/ragent"
                   target="_blank"
                   rel="noreferrer"
                   className="flex items-center"
